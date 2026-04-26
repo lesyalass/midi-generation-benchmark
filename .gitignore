@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# generated data
+outputs/
+results/
+*.mid
+*.midi
+*.json
+
+# model files / checkpoints
+models/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx

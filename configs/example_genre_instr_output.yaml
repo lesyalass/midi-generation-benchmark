@@ -1,0 +1,18 @@
+jazz:
+  Acoustic Grand Piano: {}
+  Electric Bass (finger): {}
+  Drums: {}
+  Flute: {}
+  Alto Sax: {}
+rock:
+  Electric Guitar (clean): {}
+  Electric Bass (finger): {}
+  Drums: {}
+  Rock Organ: {}
+  Acoustic Grand Piano: {}
+classical:
+  Acoustic Grand Piano: {}
+  Violin: {}
+  Cello: {}
+  Flute: {}
+  Church Organ: {}

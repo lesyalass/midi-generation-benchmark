@@ -1,0 +1,4 @@
+- filename: examples/input_piano.mid
+  instrument: Acoustic Grand Piano
+- filename: examples/input_bass.mid
+  instrument: Electric Bass (finger)
